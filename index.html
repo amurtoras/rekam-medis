@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f5faf6">
+    <meta name="theme-color" content="#f4f7fb">
     <meta name="description" content="Dashboard prototipe data pasien Amur Toras.">
     <title>Rekam Medis — Amur Toras</title>
     <link rel="icon" href="data:,">
@@ -53,7 +53,7 @@
             <div class="panel patient-panel" id="patients">
               <div class="panel-heading"><div><p class="section-kicker">CATATAN TERBARU</p><h2>Daftar pasien</h2><p class="panel-subtitle">Pantau informasi pasien dan kunjungan terbaru.</p></div><button class="button button-quiet" id="view-all-button" type="button">Lihat semua <span aria-hidden="true">→</span></button></div>
               <div class="table-toolbar">
-                <label class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4 4"/></svg><span class="visually-hidden">Cari pasien</span><input id="patient-search" type="search" placeholder="Cari nama atau nomor rekam medis..." autocomplete="off"></label>
+                <label class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4 4"/></svg><span class="visually-hidden">Cari pasien</span><input id="patient-search" type="search" placeholder="Cari pasien..." autocomplete="off"></label>
                 <label class="filter-field"><span class="visually-hidden">Filter status</span><select id="status-filter"><option value="all">Semua status</option><option value="Menunggu">Menunggu</option><option value="Konsultasi">Konsultasi</option><option value="Selesai">Selesai</option></select></label>
               </div>
               <div class="table-wrap"><table><thead><tr><th>Nama pasien</th><th>No. rekam medis</th><th>Tanggal kunjungan</th><th>Status</th><th><span class="visually-hidden">Aksi</span></th></tr></thead><tbody id="patient-table-body"></tbody></table><div class="empty-state" id="empty-state" hidden><span class="empty-icon" aria-hidden="true">⌕</span><strong>Pasien tidak ditemukan</strong><p>Coba ubah kata kunci atau filter pencarian.</p></div></div>
