@@ -230,7 +230,7 @@ document.querySelectorAll(".side-nav .nav-link").forEach((link) => {
   link.addEventListener("click", () => {
     document.querySelectorAll(".side-nav .nav-link").forEach((item) => item.classList.remove("active"));
     link.classList.add("active");
-    document.querySelector("#current-page").textContent = link.dataset.section === "patients" ? "Data pasien" : "Dashboard";
+    document.querySelector("#current-page").textContent = link.dataset.section === "patients" ? "Data pasien" : "Dasbor";
     document.querySelector(".sidebar").classList.remove("is-open");
   });
 });

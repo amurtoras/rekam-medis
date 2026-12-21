@@ -1,6 +1,6 @@
 # Rekam Medis
 
-Dashboard prototipe data pasien, dibuat dengan HTML, CSS, dan JavaScript murni. Antarmuka menggunakan Bahasa Indonesia dan responsif untuk desktop maupun ponsel.
+Dasbor prototipe data pasien, dibuat dengan HTML, CSS, dan JavaScript murni. Antarmuka menggunakan Bahasa Indonesia dan responsif untuk komputer maupun ponsel.
 
 ## Menjalankan
 
